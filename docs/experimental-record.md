@@ -1,6 +1,6 @@
 # Diagnostic pilot record
 
-This is a limited, post-submission diagnostic observation of model outputs. It is not a malware-detection benchmark. The production checkpoint's engineering verification is reported separately in the [model card](model-card.md) and [runtime record](audits/PRODUCTION_CHECKPOINT_VERIFICATION.md).
+This is a limited, post submission diagnostic observation of model outputs. It is not a malware-detection benchmark. The production checkpoint's engineering verification is reported separately in the [model card](model-card.md) and [runtime record](audits/PRODUCTION_CHECKPOINT_VERIFICATION.md).
 
 ## Inputs and preprocessing
 
